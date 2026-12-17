@@ -13,8 +13,9 @@ I work mostly with software, data, infrastructure, and the problems that appear 
 ## My projects
 
 - [Kiryoku Labs](https://kiryokulabs.com) → Independent software products, personal brand
-- [Crossmetrics](https://crossmetrics.app) → E-commerce analytics platform
 - [KibanOS](https://kibanos.com) → Self-hosted infrastructure manager
+- [Kiterm](https://kiterm.fyi) → Native terminal written in Rust
+- [Crossmetrics](https://crossmetrics.app) → E-commerce analytics platform
 - [Versionmess](https://versionmess.com) → Software release tracking
 - [Domain Doctor](https://domain-doctor.com) → Domain and infrastructure analysis
 - [arlee.dev](https://arlee.dev) → Personal website and contact
